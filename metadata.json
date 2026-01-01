@@ -1,0 +1,7 @@
+{
+  "name": "蕎光 Chialight.Lash.Beauty",
+  "description": "蕎光 (Chialight.Lash.Beauty) 是一家專注於新中式美睫與女性美體的精品工作室。提供專業美睫展示、顧客美照牆以及便捷的在線預約服務，以溫柔奶茶色調營造優雅舒適的變美體驗。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
